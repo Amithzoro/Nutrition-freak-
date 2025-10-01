@@ -1,0 +1,7 @@
+pandas
+pyttsx3
+SpeechRecognition
+PyAudio
+Pillow
+rapidfuzz
+openpyxl
